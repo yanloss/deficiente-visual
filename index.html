@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VisionAce — Acessibilidade para Deficientes Visuais</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Skip link para acessibilidade -->
+  <a href="#main" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- NAV -->
+  <nav class="navbar" role="navigation" aria-label="Navegação principal">
+    <div class="nav-inner">
+      <a href="index.html" class="logo" aria-label="VisionAce - Página inicial">
+        <span class="logo-icon" aria-hidden="true">◉</span>
+        <span>VisionAce</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="index.html" aria-current="page">Início</a></li>
+        <li><a href="noticias.html">Notícias</a></li>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#recursos">Recursos</a></li>
+        <li><a href="#galeria">Galeria</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+      <button class="dark-toggle" id="darkToggle" aria-label="Alternar modo escuro" title="Modo escuro">
+        <span class="sun" aria-hidden="true">☀️</span>
+        <span class="moon" aria-hidden="true">🌙</span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="orb orb1"></div>
+        <div class="orb orb2"></div>
+        <div class="grid-lines"></div>
+      </div>
+      <div class="hero-content">
+        <div class="badge animate-in" aria-label="Acessibilidade digital">
+          <span aria-hidden="true">♿</span> Acessibilidade Digital
+        </div>
+        <h1 id="hero-title" class="animate-in delay-1">
+          Tecnologia que<br><em>enxerga por você</em>
+        </h1>
+        <p class="hero-sub animate-in delay-2">
+          Ferramentas, recursos e informações para empoderar pessoas com deficiência visual no mundo digital.
+        </p>
+        <div class="hero-actions animate-in delay-3">
+          <a href="#recursos" class="btn btn-primary" role="button">Explorar Recursos</a>
+          <a href="noticias.html" class="btn btn-ghost" role="button">Ver Notícias</a>
+        </div>
+        <div class="hero-stats animate-in delay-4" role="list" aria-label="Estatísticas">
+          <div class="stat" role="listitem">
+            <strong>2,2 bi</strong>
+            <span>pessoas com deficiência visual no mundo</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <strong>6,5 mi</strong>
+            <span>brasileiros com deficiência visual</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat" role="listitem">
+            <strong>+80%</strong>
+            <span>dos sites ainda não são acessíveis</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero-visual animate-in delay-2" aria-hidden="true">
+        <div class="eye-diagram">
+          <div class="eye-outer">
+            <div class="eye-mid">
+              <div class="eye-inner">
+                <div class="pupil"></div>
+              </div>
+            </div>
+          </div>
+          <div class="rays">
+            <span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="sobre" aria-labelledby="sobre-title">
+      <div class="container">
+        <div class="section-label" aria-hidden="true">— Sobre o projeto</div>
+        <h2 id="sobre-title">O que é o VisionAce?</h2>
+        <div class="sobre-grid">
+          <div class="sobre-text">
+            <p>O <strong>VisionAce</strong> é uma plataforma dedicada a reunir e divulgar informações, ferramentas e tecnologias assistivas para pessoas com deficiência visual, seus familiares e profissionais da área.</p>
+            <p>Acreditamos que a tecnologia tem o poder de quebrar barreiras e proporcionar autonomia e independência para todos, independentemente de suas limitações visuais.</p>
+            <a href="#recursos" class="btn btn-outline">Conheça os recursos →</a>
+          </div>
+          <div class="sobre-cards" role="list">
+            <div class="info-card" role="listitem">
+              <div class="card-icon" aria-hidden="true">🔊</div>
+              <h3>Leitores de Tela</h3>
+              <p>Softwares que convertem texto em áudio, permitindo navegar em dispositivos sem enxergar a tela.</p>
+            </div>
+            <div class="info-card" role="listitem">
+              <div class="card-icon" aria-hidden="true">⌨️</div>
+              <h3>Navegação por Teclado</h3>
+              <p>Sistemas que permitem o uso completo de computadores e celulares sem necessidade de mouse.</p>
+            </div>
+            <div class="info-card" role="listitem">
+              <div class="card-icon" aria-hidden="true">🔍</div>
+              <h3>Alto Contraste</h3>
+              <p>Interfaces com cores de alto contraste que facilitam a leitura para pessoas com baixa visão.</p>
+            </div>
+            <div class="info-card" role="listitem">
+              <div class="card-icon" aria-hidden="true">📱</div>
+              <h3>Apps Acessíveis</h3>
+              <p>Aplicativos desenvolvidos com foco em acessibilidade e compatibilidade com tecnologias assistivas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RECURSOS -->
+    <section id="recursos" class="recursos" aria-labelledby="recursos-title">
+      <div class="container">
+        <div class="section-label" aria-hidden="true">— Ferramentas e Recursos</div>
+        <h2 id="recursos-title">Tecnologias Assistivas</h2>
+        <p class="section-sub">Conheça as principais ferramentas disponíveis para deficientes visuais.</p>
+
+        <div class="recursos-grid" role="list">
+          <article class="recurso-card" role="listitem" tabindex="0">
+            <div class="recurso-num" aria-hidden="true">01</div>
+            <h3>NVDA</h3>
+            <p>Leitor de tela gratuito e open-source para Windows. Um dos mais utilizados no mundo.</p>
+            <a href="https://www.nvaccess.org" target="_blank" rel="noopener noreferrer" class="recurso-link" aria-label="Acessar site do NVDA (abre em nova aba)">Acessar →</a>
+          </article>
+          <article class="recurso-card" role="listitem" tabindex="0">
+            <div class="recurso-num" aria-hidden="true">02</div>
+            <h3>JAWS</h3>
+            <p>Job Access With Speech — leitor de tela profissional para Windows, amplamente usado no mercado de trabalho.</p>
+            <a href="https://www.freedomscientific.com/products/software/jaws/" target="_blank" rel="noopener noreferrer" class="recurso-link" aria-label="Acessar site do JAWS (abre em nova aba)">Acessar →</a>
+          </article>
+          <article class="recurso-card" role="listitem" tabindex="0">
+            <div class="recurso-num" aria-hidden="true">03</div>
+            <h3>VoiceOver</h3>
+            <p>Leitor de tela nativo da Apple, integrado ao iPhone, iPad e Mac. Excelente qualidade de voz.</p>
+            <a href="https://www.apple.com/br/accessibility/vision/" target="_blank" rel="noopener noreferrer" class="recurso-link" aria-label="Acessar página de acessibilidade da Apple (abre em nova aba)">Acessar →</a>
+          </article>
+          <article class="recurso-card" role="listitem" tabindex="0">
+            <div class="recurso-num" aria-hidden="true">04</div>
+            <h3>TalkBack</h3>
+            <p>Leitor de tela nativo do Android, da Google. Ideal para smartphones com sistema Android.</p>
+            <a href="https://support.google.com/accessibility/android/answer/6283677" target="_blank" rel="noopener noreferrer" class="recurso-link" aria-label="Acessar página do TalkBack (abre em nova aba)">Acessar →</a>
+          </article>
+          <article class="recurso-card" role="listitem" tabindex="0">
+            <div class="recurso-num" aria-hidden="true">05</div>
+            <h3>Dosvox</h3>
+            <p>Sistema brasileiro desenvolvido pela UFRJ, focado em usuários de língua portuguesa. Gratuito.</p>
+            <a href="http://intervox.nce.ufrj.br/dosvox/" target="_blank" rel="noopener noreferrer" class="recurso-link" aria-label="Acessar site do Dosvox (abre em nova aba)">Acessar →</a>
+          </article>
+          <article class="recurso-card highlight" role="listitem" tabindex="0">
+            <div class="recurso-num" aria-hidden="true">06</div>
+            <h3>Seeing AI</h3>
+            <p>App da Microsoft que usa IA para descrever o mundo ao redor — objetos, textos, pessoas e cenas.</p>
+            <a href="https://www.microsoft.com/en-us/ai/seeing-ai" target="_blank" rel="noopener noreferrer" class="recurso-link" aria-label="Acessar site do Seeing AI (abre em nova aba)">Acessar →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEMO INTERATIVA -->
+    <section class="demo-section" aria-labelledby="demo-title">
+      <div class="container">
+        <div class="section-label" aria-hidden="true">— Experimente</div>
+        <h2 id="demo-title">Simulador de Leitura de Tela</h2>
+        <p class="section-sub">Digite um texto e ouça como um leitor de tela o interpretaria.</p>
+        <div class="demo-box">
+          <div class="demo-controls">
+            <label for="tts-input" class="demo-label">Texto para leitura:</label>
+            <textarea
+              id="tts-input"
+              class="demo-textarea"
+              placeholder="Digite qualquer texto aqui e clique em 'Ouvir'..."
+              aria-describedby="tts-hint"
+              rows="4"
+            >Bem-vindo ao VisionAce! Este é um exemplo de como um leitor de tela funciona.</textarea>
+            <span id="tts-hint" class="sr-only">Este campo permite testar a síntese de voz do navegador</span>
+          </div>
+          <div class="demo-buttons">
+            <button class="btn btn-primary" id="btnOuvir" aria-label="Ouvir o texto digitado">
+              <span aria-hidden="true">▶</span> Ouvir
+            </button>
+            <button class="btn btn-ghost" id="btnPausar" aria-label="Pausar leitura" disabled>
+              <span aria-hidden="true">⏸</span> Pausar
+            </button>
+            <button class="btn btn-ghost" id="btnParar" aria-label="Parar leitura" disabled>
+              <span aria-hidden="true">⏹</span> Parar
+            </button>
+          </div>
+          <div class="demo-status" id="demo-status" aria-live="polite" aria-atomic="true">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="status-text">Pronto para leitura</span>
+          </div>
+          <div class="voice-settings">
+            <label for="voice-speed">Velocidade: <span id="speed-val">1x</span></label>
+            <input type="range" id="voice-speed" min="0.5" max="2" step="0.1" value="1" aria-label="Velocidade da voz">
+            <label for="voice-pitch">Tom: <span id="pitch-val">1x</span></label>
+            <input type="range" id="voice-pitch" min="0.5" max="2" step="0.1" value="1" aria-label="Tom da voz">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CITAÇÃO VIA API -->
+    <section class="api-section" aria-labelledby="api-title">
+      <div class="container">
+        <div class="section-label" aria-hidden="true">— Consumo de API</div>
+        <h2 id="api-title">Frase do Dia</h2>
+        <p class="section-sub">Inspirações sobre inclusão e acessibilidade, carregadas via API externa.</p>
+        <div class="quote-box" id="quoteBox" aria-live="polite" aria-atomic="true">
+          <div class="quote-loading" id="quoteLoading" aria-label="Carregando frase...">
+            <div class="spinner" aria-hidden="true"></div>
+            <span>Carregando frase...</span>
+          </div>
+          <blockquote class="quote-content" id="quoteContent" hidden>
+            <span class="quote-icon" aria-hidden="true">"</span>
+            <p id="quoteText"></p>
+            <footer>
+              <cite id="quoteAuthor"></cite>
+              <span class="quote-tag" id="quoteTag"></span>
+            </footer>
+          </blockquote>
+          <div class="quote-error" id="quoteError" hidden role="alert">
+            <p>⚠️ Não foi possível carregar a frase. Usando conteúdo local.</p>
+          </div>
+          <button class="btn btn-outline" id="btnNovaFrase" aria-label="Carregar nova frase inspiradora">
+            <span aria-hidden="true">🔄</span> Nova frase
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERIA DINÂMICA -->
+    <section id="galeria" class="galeria-section" aria-labelledby="galeria-title">
+      <div class="container">
+        <div class="section-label" aria-hidden="true">— Galeria Dinâmica</div>
+        <h2 id="galeria-title">Inclusão em Imagens</h2>
+        <p class="section-sub">Imagens carregadas dinamicamente via API do Unsplash sobre acessibilidade e inclusão.</p>
+
+        <div class="galeria-controls">
+          <div class="galeria-filtros" role="group" aria-label="Filtrar galeria">
+            <button class="filtro-btn active" data-query="accessibility inclusion" aria-pressed="true">Todos</button>
+            <button class="filtro-btn" data-query="braille disability" aria-pressed="false">Braille</button>
+            <button class="filtro-btn" data-query="blind person technology" aria-pressed="false">Tecnologia</button>
+            <button class="filtro-btn" data-query="inclusive community" aria-pressed="false">Comunidade</button>
+          </div>
+          <button class="btn btn-ghost btn-sm" id="btnRecarregar" aria-label="Recarregar galeria">
+            <span aria-hidden="true">↺</span> Recarregar
+          </button>
+        </div>
+
+        <div class="galeria-grid" id="galeriaGrid" aria-label="Galeria de imagens" role="list">
+          <!-- Skeletons de carregamento -->
+          <div class="galeria-skeleton" aria-hidden="true"></div>
+          <div class="galeria-skeleton" aria-hidden="true"></div>
+          <div class="galeria-skeleton" aria-hidden="true"></div>
+          <div class="galeria-skeleton" aria-hidden="true"></div>
+          <div class="galeria-skeleton" aria-hidden="true"></div>
+          <div class="galeria-skeleton" aria-hidden="true"></div>
+        </div>
+
+        <!-- Modal lightbox -->
+        <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+          <button class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">✕</button>
+          <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImg" />
+            <div class="lightbox-info">
+              <p id="lightbox-title"></p>
+              <a id="lightboxLink" href="#" target="_blank" rel="noopener noreferrer">Ver no Unsplash →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="contato" aria-labelledby="contato-title">
+      <div class="container">
+        <div class="section-label" aria-hidden="true">— Fale conosco</div>
+        <h2 id="contato-title">Entre em contato</h2>
+        <p class="section-sub">Tem dúvidas, sugestões ou quer contribuir? Envie uma mensagem!</p>
+        <form class="contact-form" id="contactForm" novalidate aria-label="Formulário de contato">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nome">Nome completo <span aria-hidden="true">*</span><span class="sr-only">(obrigatório)</span></label>
+              <input type="text" id="nome" name="nome" required autocomplete="name" placeholder="Seu nome" aria-required="true" />
+              <span class="field-error" id="nome-error" role="alert" aria-live="polite"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">E-mail <span aria-hidden="true">*</span><span class="sr-only">(obrigatório)</span></label>
+              <input type="email" id="email" name="email" required autocomplete="email" placeholder="seu@email.com" aria-required="true" />
+              <span class="field-error" id="email-error" role="alert" aria-live="polite"></span>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="assunto">Assunto</label>
+            <select id="assunto" name="assunto" aria-label="Selecione o assunto">
+              <option value="">Selecione...</option>
+              <option value="duvida">Dúvida sobre tecnologias</option>
+              <option value="sugestao">Sugestão de conteúdo</option>
+              <option value="parceria">Proposta de parceria</option>
+              <option value="outro">Outro</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="mensagem">Mensagem <span aria-hidden="true">*</span><span class="sr-only">(obrigatório)</span></label>
+            <textarea id="mensagem" name="mensagem" required rows="5" placeholder="Escreva sua mensagem aqui..." aria-required="true"></textarea>
+            <span class="field-error" id="mensagem-error" role="alert" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Enviar mensagem →</button>
+          <div class="form-success" id="formSuccess" role="alert" aria-live="assertive" hidden>
+            ✅ Mensagem enviada com sucesso! Entraremos em contato em breve.
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo" aria-label="VisionAce">
+            <span aria-hidden="true">◉</span> VisionAce
+          </a>
+          <p>Tecnologia e informação para a inclusão de deficientes visuais.</p>
+        </div>
+        <nav aria-label="Links do rodapé">
+          <h3>Páginas</h3>
+          <ul role="list">
+            <li><a href="index.html">Início</a></li>
+            <li><a href="noticias.html">Notícias</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#recursos">Recursos</a></li>
+            <li><a href="#galeria">Galeria</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+        <div class="footer-info">
+          <h3>Acessibilidade</h3>
+          <p>Este site foi desenvolvido seguindo as diretrizes WCAG 2.1 e com foco em acessibilidade para todos os usuários.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 VisionAce — Projeto escolar com apoio de IA Generativa</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
